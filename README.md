@@ -44,6 +44,24 @@ $ npm run start:dev
 $ npm run start:prod
 ```
 
+## React people dashboard
+
+The React/Vite dashboard uses the `/users` API to list, view, create, and update
+people. Start the Nest API and the dashboard in separate terminals:
+
+```bash
+# terminal 1
+$ npm run start:dev
+
+# terminal 2
+$ npm run start:web
+```
+
+Open the Vite URL shown in the terminal (usually `http://localhost:5173`). The
+development server proxies `/users` requests to the Nest API on port 3000. Set
+`VITE_API_BASE_URL` when the API is hosted at a different URL. To type-check and
+build the dashboard, run `npm run build:web`.
+
 ## Run tests
 
 ```bash
